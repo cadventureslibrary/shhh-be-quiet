@@ -5165,6 +5165,60 @@
       }
     ]
   },
+  "block.poplar_leaves.ambient": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.poplar_leaves.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.poplar_leaves.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.poplar_leaves.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.poplar_leaves.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.poplar_leaves.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
   "block.portal.ambient": {
     "replace": true,
     "sounds": [
@@ -5328,6 +5382,24 @@
     ]
   },
   "block.pumpkin.carve": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.red_shrub.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.red_shrub.place": {
     "replace": true,
     "sounds": [
       {
@@ -6029,6 +6101,51 @@
       }
     ]
   },
+  "block.shelf_mushroom.bounce": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.shelf_mushroom.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.shelf_mushroom.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.shelf_mushroom.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.shelf_mushroom.step": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
   "block.shroomlight.break": {
     "replace": true,
     "sounds": [
@@ -6651,6 +6768,60 @@
     ]
   },
   "block.stone_pressure_plate.click_on": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.straw_bed.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.straw_bed.break_leave": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.straw_bed.fall": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.straw_bed.hit": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.straw_bed.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "block.straw_bed.step": {
     "replace": true,
     "sounds": [
       {
@@ -9531,6 +9702,42 @@
     ]
   },
   "entity.creeper.primed": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "entity.cushion.break": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "entity.cushion.get_up": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "entity.cushion.place": {
+    "replace": true,
+    "sounds": [
+      {
+        "name": "britishconnah:meme/silence",
+        "volume": 0.001
+      }
+    ]
+  },
+  "entity.cushion.sit": {
     "replace": true,
     "sounds": [
       {
