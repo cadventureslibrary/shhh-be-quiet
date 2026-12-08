@@ -1,14 +1,14 @@
 {
   "pack": {
-    "min_format": [97, 1],
-    "max_format": [97, 255],
+    "min_format": [104, 0],
+    "max_format": [104, 255],
     "description": [
       "But I thought you told me to say [noise]?"
     ],
     "meta": {
       "authors": ["britishconnah"],
-      "modified": "2026-09-21",
-      "version": "26.3"
+      "modified": "2026-12-08",
+      "version": "26.4"
     }
   }
 }
